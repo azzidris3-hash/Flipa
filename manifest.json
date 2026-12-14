@@ -1,0 +1,21 @@
+{
+  "name": "السحب الأسبوعي الكبير",
+  "short_name": "السحب الأسبوعي",
+  "description": "تطبيق سحب أسبوعي مجاني بجمع التذاكر ومشاهدة الإعلانات بلا حدود",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#060b19",
+  "theme_color": "#060b19",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
